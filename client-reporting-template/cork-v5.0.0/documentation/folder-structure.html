@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no">
+    <title>Folder Structure | Cork Admin - Bootstrap 5 Admin Template</title>
+    <link rel="icon" type="image/x-icon" href="../html/src/assets/img/favicon.ico"/>
+    <link href="../html/layouts/vertical-light-menu/css/light/loader.css" rel="stylesheet" type="text/css" />
+    <link href="../html/layouts/vertical-light-menu/css/dark/loader.css" rel="stylesheet" type="text/css" />
+    <script src="../html/layouts/vertical-light-menu/loader.js"></script>
+    <!-- BEGIN GLOBAL MANDATORY STYLES -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- /Google Fonts -->
+    <link href="../html/src/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/utilities/utilities.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/plugins/src/waves/waves.min.css" rel="stylesheet" type="text/css" />
+    
+    <link href="../html/src/assets/css/light/main.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/main.css" rel="stylesheet" type="text/css" />
+    
+    <link rel="stylesheet" href="../html/src/assets/css/light/theme-customizer.css">
+    <link rel="stylesheet" href="../html/src/assets/css/dark/theme-customizer.css">
+
+    <link rel="stylesheet" href="../html/src/plugins/src/prism/prism.css">
+    
+    <link rel="stylesheet" href="../html/src/plugins/css/light/perfect-scrollbar/perfect-scrollbar.css">
+    <link rel="stylesheet" href="../html/src/plugins/css/dark/perfect-scrollbar/perfect-scrollbar.css">
+    
+    <!-- END GLOBAL MANDATORY STYLES -->
+    
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+    <link href="../html/src/assets/css/light/pages/layout.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/pages/layout.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/docs.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/docs-dark.css" rel="stylesheet" type="text/css" />
+
+    <link href="../html/src/assets/css/light/components/timeline.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/components/timeline.css" rel="stylesheet" type="text/css" />
+    <!-- END PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+</head>
+<body data-page="true" class="page-cork-landing">
+
+    <!-- BEGIN LOADER -->
+    <div id="load_screen"> <div class="loader"> <div class="loader-content">
+        <div class="spinner-grow align-self-center"></div>
+    </div></div></div>
+    <!--  END LOADER -->
+
+    <!--  BEGIN NAVBAR  -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+
+        <div class="container-fluid">
+            
+            <div class="d-flex align-items-center">
+                <div class="navbar-toggle d-xl-none me-2 ">
+                    <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-menu-3">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 6h10" />
+                        <path d="M4 12h16" />
+                        <path d="M7 12h13" />
+                        <path d="M4 18h10" />
+                    </svg>
+                </div>
+                
+                <a class="navbar-brand" href="https://designreset.com/cork-admin/" target="_blank">
+                    <img src="./assets/images/logo2.svg" alt="logo">
+                </a>
+            </div>
+            
+            <div class="d-flex align-items-center" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-lg-0  ms-auto">
+                    <!-- <li class="nav-item d-lg-inline-block d-none">
+                        <a class="nav-link active" target="_blank" href="https://designreset.com/cork/documentation/">Documentation</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link active" target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188/support">Support</a>
+                    </li>
+                </ul>
+                <div class="">
+                    <a target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" class="btn btn-gradient-primary">Purchase</a>
+                </div>
+            </div>
+            
+        </div>
+    </nav>
+    <!--  END NAVBAR  -->
+
+    <div class="docs-sidebar-overlay"></div>
+
+    <!-- Docs Sidebar -->
+    
+    <div class="docs-sidebar">
+
+        <div class="ds-container">
+            
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a href="https://designreset.com/cork-admin/" class="cork-html" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-bootstrap"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M2 12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2" /><path d="M2 12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2" /><path d="M9 16v-8h3.5a2 2 0 1 1 0 4h-3.5h4a2 2 0 1 1 0 4h-4z" /></svg>
+                        Cork HTML
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://designreset.com/cork-admin-laravel/" class="cork-laravel" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-laravel"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 17l8 5l7 -4v-8l-4 -2.5l4 -2.5l4 2.5v4l-11 6.5l-4 -2.5v-7.5l-4 -2.5z" /><path d="M11 18v4" /><path d="M7 15.5l7 -4" /><path d="M14 7.5v4" /><path d="M14 11.5l4 2.5" /><path d="M11 13v-7.5l-4 -2.5l-4 2.5" /><path d="M7 8l4 -2.5" /><path d="M18 10l4 -2.5" /></svg>
+                        Cork Laravel
+                    </a>
+                </li>
+            </ul>
+            
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Getting Started</span></li>
+                <li><a href="./index.html">Introduction</a></li>
+                <li><a href="./license.html">Licenses</a></li>
+                <li><a href="./folder-structure.html" class="active">Folder Structure</a></li>
+                <li><a href="./grid-system.html">Grid System</a></li>
+                <li><a href="./starter-kit.html">Starter Kit</a></li>
+                <li><a href="./installation.html">Installation</a></li>
+            </ul>
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Styles and Utility</span></li>
+                <li><a href="./utility-classes.html">Cork Utility Classes</a></li>
+                <li><a href="./scss.html">SCSS</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Help Center</span></li>
+                <li><a href="./attributes.html">Attributes</a></li>
+                <li><a href="./support.html">Support</a></li>
+                <li><a href="./changelog.html">Changelog</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a target="_blank" href="https://designreset.com/cork/documentation/laravel/index.html" class="cork-laravel-docs">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-book-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z" /><path d="M19 16h-12a2 2 0 0 0 -2 2" /><path d="M9 8h6" /></svg> 
+                        Laravel Documentation
+                    </a>
+                </li>
+            </ul>
+            
+        </div>
+        
+    </div>
+     
+    <!-- ./End Docs Sidebar -->
+
+    <div class="tc-overlay"></div>
+
+    <!-- Docs Content Area -->
+    
+    <div class="docs-content">
+
+        <div class="dc-container pt-5">
+
+
+            <h1 class="fw:600">Folder Structure</h1>
+
+            <hr>
+
+            <p>Understanding the folder structure is essential for efficient customization, maintenance, and scaling of your project. The Cork Admin template follows a clean and modular file organization strategy that separates compiled assets from source files, making it easy to navigate and extend.</p>
+
+            
+
+            <h4 class="mt-5 mb-2 fw:600">Main Package</h4>
+
+            <div class="code-snippet mt-4">
+                <p class="px-3">Bash</p>
+                <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── cork-v5.0
+    └── Documentation
+    └── HTML
+    └── Tools</code></pre>
+<!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+</div>
+            
+            
+
+
+            <h4 class="mt-5 mb-2 fw:600">HTML</h4>
+
+            <p>Below is an overview of the main directories included in the package :</p>
+
+
+            <div class="code-snippet mt-4">
+                <p class="px-3">Bash</p>
+                <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── HTML                    -> Contains the HTML version of CORK ADMIN
+    ├── vertical-light-menu
+    ├── vertical-dark-menu
+    ├── modern-light-menu
+    ├── modern-dark-menu
+    ├── horizontal-light-menu
+    ├── horizontal-dark-menu
+    |
+    |
+    ├── layouts
+    ├── scss
+    ├── src
+    |
+    |
+    ├── 403.html
+    ├── 404.html
+    ├── 500.html
+    ├── about-us.html
+    ├── checkout.html
+    ├── checkout-empty.html
+    ├── coming-soon.html
+    ├── contact-us.html
+    ├── cork-landing.html
+    ├── faqs.html
+    ├── home.html
+    ├── maintenence.html
+    ├── payment.html
+    ├── pricing.html
+    ├── product.html
+    ├── reset-password-boxed.html
+    ├── reset-password-cover.html
+    ├── shop.html
+    ├── sign-in-boxed.html
+    ├── sign-in-cover.html
+    ├── sign-up-boxed.html
+    ├── sign-up-cover.html
+    ├── update-password-boxed.html
+    ├── update-password-cover.html
+    ├── verify-boxed.html
+    └── verify-cover.html</code></pre>
+<!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+</div>
+            
+        <p class="mt-3">Now, folder contains several different folder and files. So, now let's explore them one by one.</p>
+
+
+
+        <h4 class="mt-5 mb-2 fw:600">1. <code>vertical-light-menu</code> Folder </h4>
+        
+        <p>Contains all the HTML files of the pages and starter kit folder.</p>
+
+
+        <div class="code-snippet mt-4">
+            <p class="px-3">Bash</p>
+            <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── vertical-light-menu                                       -> HTML Files
+    ├── app-*.html                              -> All Application Files
+    ├── auth-*.html                             -> All Authedication Files
+    ├── charts.html                             -> Charts
+    ├── component-*.html                        -> All Components Files
+    ├── element-*.html                          -> All Elements Files
+    ├── form-*.html                             -> All Form Files
+    ├── index.html                              -> Default Dashboard
+    ├── index2.html                             -> Secondary Dashboard
+    ├── layout-*.html                           -> All Layouts Files
+    ├── map.html                                -> Maps
+    ├── pages-*.html                            -> All Pages Files
+    ├── table-*.html                            -> All Tables Files
+    ├── user-*.html                             -> All User Files
+    └── widgets.html                            -> Widgets</code></pre>
+<!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+</div>
+
+
+        
+        <h4 class="mt-5 mb-2 fw:600">2. <code>src</code> Folder </h4>
+                
+        <p>Contains all the source HTML files of the pages and starter kit folder</p>
+
+
+        <div class="code-snippet mt-4">
+            <p class="px-3">Bash</p>
+            <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── src                                         -> Contains all the Source Files 
+    ├── assets                                  -> Contains all the CSS, Images and JS 
+    |   ├── css
+    |   ├── img
+    |   └── js
+    |
+    ├── bootstrap                               -> Bootstrap Framework
+    |
+    └── plugins                                 -> All the plugins CSS and JS including Custom files
+        ├── css
+        └── src</code></pre>
+        <!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+        </div>
+
+
+
+
+
+        <h4 class="mt-5 mb-2 fw:600">3. <code>scss</code> Folder </h4>
+                
+        <p>Contains all the SCSS files</p>
+
+
+        <div class="code-snippet mt-4">
+            <p class="px-3">Bash</p>
+            <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── scss                                        -> Sass Files
+    ├── base
+    ├── dark                                    -> All Dark assets and plugins SCSS
+    |   ├── assets
+    |   └── plugin
+    |
+    ├── layouts                                 -> All the LAYOUTS SCSS + Customizer SCSS
+    |
+    ├── light                                   -> All Light assets and plugins SCSS
+    |   ├── assets
+    |   └── plugin
+    |
+    └── utilities                               -> All UTILITY SCSS</code></pre>
+        <!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+        </div>
+
+
+
+        <h4 class="mt-5 mb-2 fw:600">4. <code>layouts</code> Folder </h4>
+                
+        <p>Contains all each layout CSS and JS</p>
+
+
+        <div class="code-snippet mt-4">
+            <p class="px-3">Bash</p>
+            <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── layouts                                       -> Layout CSS and JS
+    └── vertical-light-menu
+        ├── css
+        |   ├── dark
+        |   └── light
+        |
+        ├── app.js
+        └── loader.js</code></pre>
+        <!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+        </div>
+
+
+        <h4 class="mt-5 mb-2 fw:600">Inside <code>vertical-light-menu</code> Folder </h4>
+
+        <div class="code-snippet mt-4">
+            <p class="px-3">Bash</p>
+            <pre class="mb-0">
+<code class="language-markup" id="copy-html">├── HTML
+    |   ├── vertical-light-menu                           -> HTML Files
+    |   |    |
+    |   |    ├── app-*.html                              -> All Application Files
+    |   |    ├── auth-*.html                             -> All Authedication Files
+    |   |    ├── charts.html                             -> Charts
+    |   |    ├── component-*.html                        -> All Components Files
+    |   |    ├── element-*.html                          -> All Elements Files
+    |   |    ├── form-*.html                             -> All Form Files
+    |   |    ├── index.html                              -> Default Dashboard
+    |   |    ├── index2.html                             -> Secondary Dashboard
+    |   |    ├── layout-*.html                           -> All Layouts Files
+    |   |    ├── map.html                                -> Maps
+    |   |    ├── pages-*.html                            -> All Pages Files
+    |   |    ├── table-*.html                            -> All Tables Files
+    |   |    ├── user-*.html                             -> All User Files
+    |   |    └── widgets.html                            -> Widgets
+    |   |
+    |   ├── 403.html
+    |   ├── 404.html
+    |   ├── 500.html
+    |   ├── about-us.html
+    |   ├── checkout.html
+    |   ├── checkout-empty.html
+    |   ├── coming-soon.html
+    |   ├── contact-us.html
+    |   ├── cork-landing.html
+    |   ├── faqs.html
+    |   ├── home.html
+    |   ├── maintenence.html
+    |   ├── payment.html
+    |   ├── pricing.html
+    |   ├── product.html
+    |   ├── reset-password-boxed.html
+    |   ├── reset-password-cover.html
+    |   ├── shop.html
+    |   ├── sign-in-boxed.html
+    |   ├── sign-in-cover.html
+    |   ├── sign-up-boxed.html
+    |   ├── sign-up-cover.html
+    |   ├── update-password-boxed.html
+    |   ├── update-password-cover.html
+    |   ├── verify-boxed.html
+    |   ├── verify-cover.html
+    |   |
+    |   |
+    |   |
+    |   |
+    |   ├── src                                         -> Contains all the Source Files
+    |   |    ├── assets                                 -> Contains all the CSS, Images and JS 
+    |   |    |   ├── css
+    |   |    |   ├── img
+    |   |    |   └── js
+    |   |    |
+    |   |    ├── bootstrap                               -> Bootstrap Framework
+    |   |    |
+    |   |    └── plugins                                 -> All the plugins CSS and JS including Custom files
+    |   |        ├── css
+    |   |        └── src
+    |   |
+    |   |
+    |   |
+    |   ├── scss                                        -> Sass Files
+    |   |     ├── base
+    |   |     ├── dark                                    -> All Dark assets and plugins SCSS
+    |   |     |   ├── assets
+    |   |     |   └── plugin
+    |   |     |
+    |   |     ├── layouts                                 -> All the LAYOUTS SCSS + Customizer SCSS
+    |   |     |
+    |   |     ├── light                                   -> All Light assets and plugins SCSS
+    |   |     |   ├── assets
+    |   |     |   └── plugin
+    |   |     |
+    |   |     └── utilities                               -> All UTILITY SCSS
+    |   |    
+    |   |    
+    |   |    
+    |   └── layouts                                       -> Layout CSS and JS
+    |        └── vertical-light-menu
+    |            ├── css
+    |            |   ├── dark
+    |            |   └── light
+    |            |
+    |            ├── app.js
+    |            └── loader.js
+    |   
+    |   
+    |   
+    └── tools
+        ├── gulpfile.js
+        ├── package.json
+        └── package-lock.json</code></pre>
+        <!-- <div class="copy-icon jsclipboard"  data-clipboard-target="#copy-html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div> -->
+        </div>
+        
+        
+
+            <div class="alert bg-info:100 dark:bg-info:800 fade show mt-5" role="alert">
+                <div class="d-flex">
+                    <div class="text-info:500 dark:text-info:50 mb-0">
+                        <span class="alert-icon d-inline-block me-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-info-square-rounded"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M12 2l.642 .005l.616 .017l.299 .013l.579 .034l.553 .046c4.687 .455 6.65 2.333 7.166 6.906l.03 .29l.046 .553l.041 .727l.006 .15l.017 .617l.005 .642l-.005 .642l-.017 .616l-.013 .299l-.034 .579l-.046 .553c-.455 4.687 -2.333 6.65 -6.906 7.166l-.29 .03l-.553 .046l-.727 .041l-.15 .006l-.617 .017l-.642 .005l-.642 -.005l-.616 -.017l-.299 -.013l-.579 -.034l-.553 -.046c-4.687 -.455 -6.65 -2.333 -7.166 -6.906l-.03 -.29l-.046 -.553l-.041 -.727l-.006 -.15l-.017 -.617l-.004 -.318v-.648l.004 -.318l.017 -.616l.013 -.299l.034 -.579l.046 -.553c.455 -4.687 2.333 -6.65 6.906 -7.166l.29 -.03l.553 -.046l.727 -.041l.15 -.006l.617 -.017c.21 -.003 .424 -.005 .642 -.005zm0 9h-1l-.117 .007a1 1 0 0 0 0 1.986l.117 .007v3l.007 .117a1 1 0 0 0 .876 .876l.117 .007h1l.117 -.007a1 1 0 0 0 .876 -.876l.007 -.117l-.007 -.117a1 1 0 0 0 -.764 -.857l-.112 -.02l-.117 -.006v-3l-.007 -.117a1 1 0 0 0 -.876 -.876l-.117 -.007zm.01 -3l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007z"></path></svg>
+                        </span>
+                    </div>
+                    <div class="align-self-center">
+                        <p class="alert-title text-info:500 dark:text-dark:200 mb-0">
+                            For more information kindly prefer <a href="https://themeforest.net/licenses/standard" target="_blank" class="text-dark:500 dark:text-white"> Envato Licence</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <!-- Copyright Footer Wrapper -->
+
+        <div id="copyrightFooterWrapper">
+
+            <div class="copyright-footer-wrapper container-fluid">
+
+                <div class="d-flex justify-content-between">
+                    <div class="">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Copyright © <span class="dynamic-year">2026</span> <a target="_blank" class="text-success:500 dark:text-success:400" href="https://designreset.com/cork-admin/">DesignReset</a>, All rights reserved.</p>
+                    </div>
+
+                    <div class="d-lg-block d-none">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Coded with <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="text-danger:500 dark:text-danger:400 icon icon-tabler icons-tabler-outline icon-tabler-heart-bolt"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.003 5.997" /><path d="M19 16l-2 3h4l-2 3" /></svg></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ./End Copyright Footer Wrapper -->
+
+
+    </div>
+     
+    <!-- ./End Docs Content Area -->
+
+
+    <!-- BEGIN GLOBAL MANDATORY SCRIPTS -->
+    <script src="../html/src/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../html/src/plugins/src/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../html/src/plugins/src/mousetrap/mousetrap.min.js"></script>
+    <script src="../html/src/plugins/src/waves/waves.min.js"></script>
+    <script src="../html/src/plugins/src/prism/prism.js"></script>
+    <script src="../html/src/plugins/src/clipboard/clipboard.min.js"></script>
+    <script src="../html/src/assets/js/theme-customizer.js"></script>
+    <!-- END GLOBAL MANDATORY SCRIPTS -->
+
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+    <script src="./assets/script.js"></script>
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+</body>
+</html>

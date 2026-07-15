@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no">
+    <title>Changelog | Cork Admin - Bootstrap 5 Admin Template</title>
+    <link rel="icon" type="image/x-icon" href="../html/src/assets/img/favicon.ico"/>
+    <link href="../html/layouts/vertical-light-menu/css/light/loader.css" rel="stylesheet" type="text/css" />
+    <link href="../html/layouts/vertical-light-menu/css/dark/loader.css" rel="stylesheet" type="text/css" />
+    <script src="../html/layouts/vertical-light-menu/loader.js"></script>
+    <!-- BEGIN GLOBAL MANDATORY STYLES -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- /Google Fonts -->
+    <link href="../html/src/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/utilities/utilities.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/plugins/src/waves/waves.min.css" rel="stylesheet" type="text/css" />
+    
+    <link href="../html/src/assets/css/light/main.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/main.css" rel="stylesheet" type="text/css" />
+    
+    <link rel="stylesheet" href="../html/src/assets/css/light/theme-customizer.css">
+    <link rel="stylesheet" href="../html/src/assets/css/dark/theme-customizer.css">
+
+    <link rel="stylesheet" href="../html/src/plugins/src/prism/prism.css">
+    
+    <link rel="stylesheet" href="../html/src/plugins/css/light/perfect-scrollbar/perfect-scrollbar.css">
+    <link rel="stylesheet" href="../html/src/plugins/css/dark/perfect-scrollbar/perfect-scrollbar.css">
+    
+    <!-- END GLOBAL MANDATORY STYLES -->
+    
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+    <link href="../html/src/assets/css/light/pages/layout.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/pages/layout.css" rel="stylesheet" type="text/css" />
+    
+    <link href="../html/src/assets/css/light/components/timeline.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/components/timeline.css" rel="stylesheet" type="text/css" />
+
+    <link href="./assets/docs.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/docs-dark.css" rel="stylesheet" type="text/css" />
+
+    <!-- END PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+</head>
+<body data-page="true" class="page-cork-landing">
+
+    <!-- BEGIN LOADER -->
+    <div id="load_screen"> <div class="loader"> <div class="loader-content">
+        <div class="spinner-grow align-self-center"></div>
+    </div></div></div>
+    <!--  END LOADER -->
+
+    <!--  BEGIN NAVBAR  -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+
+        <div class="container-fluid">
+            
+            <div class="d-flex align-items-center">
+                <div class="navbar-toggle d-xl-none me-2 ">
+                    <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-menu-3">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 6h10" />
+                        <path d="M4 12h16" />
+                        <path d="M7 12h13" />
+                        <path d="M4 18h10" />
+                    </svg>
+                </div>
+                
+                <a class="navbar-brand" href="https://designreset.com/cork-admin/" target="_blank">
+                    <img src="./assets/images/logo2.svg" alt="logo">
+                </a>
+            </div>
+            
+            <div class="d-flex align-items-center" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-lg-0  ms-auto">
+                    <!-- <li class="nav-item d-lg-inline-block d-none">
+                        <a class="nav-link active" target="_blank" href="https://designreset.com/cork/documentation/">Documentation</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link active" target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188/support">Support</a>
+                    </li>
+                </ul>
+                <div class="">
+                    <a target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" class="btn btn-gradient-primary">Purchase</a>
+                </div>
+            </div>
+            
+        </div>
+    </nav>
+    <!--  END NAVBAR  -->
+
+    <div class="docs-sidebar-overlay"></div>
+
+    <!-- Docs Sidebar -->
+    
+    <div class="docs-sidebar">
+
+        <div class="ds-container">
+            
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a href="https://designreset.com/cork-admin/" class="cork-html" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-bootstrap"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M2 12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2" /><path d="M2 12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2" /><path d="M9 16v-8h3.5a2 2 0 1 1 0 4h-3.5h4a2 2 0 1 1 0 4h-4z" /></svg>
+                        Cork HTML
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://designreset.com/cork-admin-laravel/" class="cork-laravel" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-laravel"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 17l8 5l7 -4v-8l-4 -2.5l4 -2.5l4 2.5v4l-11 6.5l-4 -2.5v-7.5l-4 -2.5z" /><path d="M11 18v4" /><path d="M7 15.5l7 -4" /><path d="M14 7.5v4" /><path d="M14 11.5l4 2.5" /><path d="M11 13v-7.5l-4 -2.5l-4 2.5" /><path d="M7 8l4 -2.5" /><path d="M18 10l4 -2.5" /></svg>
+                        Cork Laravel
+                    </a>
+                </li>
+            </ul>
+            
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Getting Started</span></li>
+                <li><a href="./index.html">Introduction</a></li>
+                <li><a href="./license.html">Licenses</a></li>
+                <li><a href="./folder-structure.html">Folder Structure</a></li>
+                <li><a href="./grid-system.html">Grid System</a></li>
+                <li><a href="./starter-kit.html">Starter Kit</a></li>
+                <li><a href="./installation.html">Installation</a></li>
+            </ul>
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Styles and Utility</span></li>
+                <li><a href="./utility-classes.html">Cork Utility Classes</a></li>
+                <li><a href="./scss.html">SCSS</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Help Center</span></li>
+                <li><a href="./attributes.html">Attributes</a></li>
+                <li><a href="./support.html">Support</a></li>
+                <li><a href="./changelog.html" class="active">Changelog</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a target="_blank" href="https://designreset.com/cork/documentation/laravel/index.html" class="cork-laravel-docs">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-book-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z" /><path d="M19 16h-12a2 2 0 0 0 -2 2" /><path d="M9 8h6" /></svg> 
+                        Laravel Documentation
+                    </a>
+                </li>
+            </ul>
+            
+        </div>
+        
+    </div>
+     
+    <!-- ./End Docs Sidebar -->
+
+    <div class="tc-overlay"></div>
+
+    <!-- Docs Content Area -->
+    
+    <div class="docs-content">
+
+        <div class="dc-container pt-5">
+
+
+            <h1 class="fw:600">Changelog</h1>
+
+        <hr>
+
+        <p class="mb-5">Stay up to date with the latest improvements, features, bug fixes, and enhancements made to the Cork Admin Template. We continuously strive to improve performance, compatibility, and user experience based on your feedback and ongoing web standards.</p>
+        
+
+        <!-- Timeline -->
+        <div class="timeline">
+            
+
+            <!-- Update Identity Badge -->
+            <div class="timeline-update-identity first:mt-0 mb-3">
+                <h5 class="mb-0 fw:700">v5.0.0 <span class="badge bg-secondary:500 text-secondary:50 dark:bg-secondary:500 dark:text-secondary:100">Major Update</span></h5>
+            </div>
+            <!-- End Update Identity Badge -->
+            
+            <!-- Heading -->
+            <div class="timeline-meta first:mt-0 mb-5">
+                <h4 class="text-uppercase text-uppercase text-dark:500 dark:text-dark:200 mb-0">13 April, 2026</h4>
+            </div>
+            <!-- End Heading -->
+            
+
+
+            <!-- ==============  -->
+            <!--   Newly Added -->
+            <!-- ============== -->
+            
+
+            <!-- Update Type Badge -->
+            <div class="timeline-update-type first:mt-0 mb-4">
+                <div class="d-flex align-items-center">
+                    <div class="badge--group me-3">
+                        <div class="badge badge-primary badge-dot"></div>
+                    </div>
+                     
+                    <span class="text-dark:500 dark:text-dark:100 fw:600">Newly Added</span>
+                </div>
+                 
+            </div>
+            <!-- End Update Type Badge -->
+            
+            
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Analytics - Dashboard Design
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Sales - Dashboard Design
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Chat App - Design and functionality
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Mailbox App - Design and functionality
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Notes App - Design and functionality
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Kanban App - Design and functionality
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Users App Section
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Profile</li>
+                        <li>Cards</li>
+                        <li>List</li>
+                        <li>Create</li>
+                        <li>Edit</li>
+                        <li>Account</li>
+                    </ul>
+                    
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Invoice App Design
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>List</li>
+                        <li>Preview</li>
+                        <li>Add</li>
+                        <li>Edit</li>
+                    </ul>
+                    
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Ecommerce App Design
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Product</li>
+                        <li>List</li>
+                        <li>Create</li>
+                        <li>Edit</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Component
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Tab - New Design</li>
+                        <li>Accordions</li>
+                        <li>Timeline - New Design</li>
+                        <li>Pricing table - New Design</li>
+                        <li>Drag and Drop - Introduced jKanban</li>
+                        <li>Font icons - Introduced Tabler Icon and New Design</li>
+                        <li>Flag icons - Added More Flags and New Design</li>
+                    </ul>                    
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Pages - Added new user pages sections
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Home</li>
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>FAQ's</li>
+                        <li>Pricing</li>
+                        <li>Maintenance</li>
+                        <li>Coming Soon</li>
+                        <li>Shop</li>
+                        <li>Product</li>
+                        <li>Checkout</li>
+                        <li>Checkout Empty</li>
+                        <li>Sign In</li>
+                        <li>Sign Up</li>
+                        <li>Reset Password</li>
+                        <li>Update Password</li>
+                        <li>Verify</li>
+                        <li>Sign In (Centered Design)</li>
+                        <li>Sign Up (Centered Design)</li>
+                        <li>Reset Password (Centered Design)</li>
+                        <li>Update Password (Centered Design)</li>
+                        <li>Verify (Centered Design)</li>
+                        <li>Error 403</li>
+                        <li>Error 404</li>
+                        <li>Error 500</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Re-write Layout Design and Functionality
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Introduced Tabular Icons</li>
+                        <li>Chat Dropdown</li>
+                        <li>Notification Dropdown</li>
+                        <li>Profile Sidebar</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            
+            <!-- ==============  -->
+            <!--    Updated    -->
+            <!-- ============== -->
+            
+
+            <!-- Update Type Badge -->
+            <div class="timeline-update-type first:mt-0 mb-4 mt-4">
+                <!-- <span class="badge bg-primary:500 text-primary:50 dark:bg-primary:500 dark:text-primary:100 mb-3">Newly Added</span> -->
+                <div class="d-flex align-items-center">
+                    <div class="badge--group me-3">
+                        <div class="badge badge-warning badge-dot"></div>
+                    </div>
+                     
+                    <span class="text-dark:500 dark:text-dark:100 fw:600">Updated</span>
+                </div>
+                 
+            </div>
+            <!-- End Update Type Badge -->
+            
+            
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Bootstrap v5.3.3
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Updated Folder structre of the images
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Replaced Images
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Elements
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Alerts - Enhance UI</li>
+                        <li>Avatar - Enhance UI</li>
+                        <li>Color Library - Added New Color Pallets</li>
+                        <li>Pagination - Enhance UI</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Tables - Enhance UI
+                    </h3>
+
+                    <!-- <p class="mt-1 small text-dark:600 dark:text-dark:400">
+                        Enhance UI
+                    </p> -->
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        DataTable - Enhance UI
+                    </h3>
+
+                    <!-- <p class="mt-1 small text-dark:600 dark:text-dark:400">
+                        Enhance UI
+                    </p> -->
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Forms - Enhance UI
+                    </h3>
+
+                    <!-- <p class="mt-1 small text-dark:600 dark:text-dark:400">
+                        Enhance UI
+                    </p> -->
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Maps - Enhance UI
+                    </h3>
+
+                    <!-- <p class="mt-1 small text-dark:600 dark:text-dark:400">
+                        Enhance UI
+                    </p> -->
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+
+            <!-- ==============  -->
+            <!--   Depreciated -->
+            <!-- ============== -->
+
+
+            <!-- Update Type Badge -->
+            <div class="timeline-update-type first:mt-0 mb-4 mt-4">
+                <div class="d-flex align-items-center">
+                    <div class="badge--group me-3">
+                        <div class="badge badge-danger badge-dot"></div>
+                    </div>
+                     
+                    <span class="text-dark:500 dark:text-dark:100 fw:600">Depreciated</span>
+                </div>
+            </div>
+            <!-- End Update Type Badge -->
+            
+            
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Todo App
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Scrumboard (now Kanban) - made with jquery ui
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Blog App Sections
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Ecommerce App - Shop Page
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Components
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Feather Icons</li>
+                        <li>Fontawesome</li>
+                        <li>Dragula - Drag and Drop</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Elements
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Search</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        User
+                    </h3>
+
+                    <ul class="mt-3">
+                        <li>Profile</li>
+                        <li>Account Settings</li>
+                    </ul>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+
+
+            <!-- Item -->
+            <div class="d-flex gap-3 timeline-content-container">
+                <!-- Dot -->
+                <div class="position-relative timeline-progress">
+                    <div class="position-relative z-1 d-flex justify-content-center align-items-center">
+                        <div class="rounded-circle bg-dark:300 dark:bg-dark:500"></div>
+                    </div>
+                </div>
+                <!-- End Dot -->
+
+                <!-- Right Content -->
+                <div class="timeline-content timeline-right-content flex-grow-1 pt-1 pb-3">
+                    <h3 class="d-flex text-dark dark:text-dark:200 align-items-center">
+                        Pages Section
+                    </h3>
+                </div>
+                <!-- End Right Content -->
+            </div>
+            <!-- End Item -->
+
+        </div>
+        <!-- End Timeline -->
+        
+        
+
+        </div>
+
+
+        <!-- Copyright Footer Wrapper -->
+
+        <div id="copyrightFooterWrapper">
+
+            <div class="copyright-footer-wrapper container-fluid">
+
+                <div class="d-flex justify-content-between">
+                    <div class="">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Copyright © <span class="dynamic-year">2026</span> <a target="_blank" class="text-success:500 dark:text-success:400" href="https://designreset.com/cork-admin/">DesignReset</a>, All rights reserved.</p>
+                    </div>
+
+                    <div class="d-lg-block d-none">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Coded with <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="text-danger:500 dark:text-danger:400 icon icon-tabler icons-tabler-outline icon-tabler-heart-bolt"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.003 5.997" /><path d="M19 16l-2 3h4l-2 3" /></svg></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ./End Copyright Footer Wrapper -->
+
+
+    </div>
+     
+    <!-- ./End Docs Content Area -->
+
+
+    <!-- BEGIN GLOBAL MANDATORY SCRIPTS -->
+    <script src="../html/src/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../html/src/plugins/src/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../html/src/plugins/src/mousetrap/mousetrap.min.js"></script>
+    <script src="../html/src/plugins/src/waves/waves.min.js"></script>
+    <script src="../html/src/plugins/src/prism/prism.js"></script>
+    <script src="../html/src/plugins/src/clipboard/clipboard.min.js"></script>
+    <script src="../html/src/assets/js/theme-customizer.js"></script>
+    <!-- END GLOBAL MANDATORY SCRIPTS -->
+
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+    <script src="./assets/script.js"></script>
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+</body>
+</html>

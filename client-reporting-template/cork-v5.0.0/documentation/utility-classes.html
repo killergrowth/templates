@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no">
+    <title>Cork Utility Classes | Cork Admin - Bootstrap 5 Admin Template</title>
+    <link rel="icon" type="image/x-icon" href="../html/src/assets/img/favicon.ico"/>
+    <link href="../html/layouts/vertical-light-menu/css/light/loader.css" rel="stylesheet" type="text/css" />
+    <link href="../html/layouts/vertical-light-menu/css/dark/loader.css" rel="stylesheet" type="text/css" />
+    <script src="../html/layouts/vertical-light-menu/loader.js"></script>
+    <!-- BEGIN GLOBAL MANDATORY STYLES -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- /Google Fonts -->
+    <link href="../html/src/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/utilities/utilities.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/plugins/src/waves/waves.min.css" rel="stylesheet" type="text/css" />
+    
+    <link href="../html/src/assets/css/light/main.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/main.css" rel="stylesheet" type="text/css" />
+    
+    <link rel="stylesheet" href="../html/src/assets/css/light/theme-customizer.css">
+    <link rel="stylesheet" href="../html/src/assets/css/dark/theme-customizer.css">
+
+    <link rel="stylesheet" href="../html/src/plugins/src/prism/prism.css">
+    
+    <link rel="stylesheet" href="../html/src/plugins/css/light/perfect-scrollbar/perfect-scrollbar.css">
+    <link rel="stylesheet" href="../html/src/plugins/css/dark/perfect-scrollbar/perfect-scrollbar.css">
+    
+    <!-- END GLOBAL MANDATORY STYLES -->
+    
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+    <link href="../html/src/assets/css/light/pages/layout.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/pages/layout.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/docs.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/docs-dark.css" rel="stylesheet" type="text/css" />
+
+    <link href="../html/src/assets/css/light/components/timeline.css" rel="stylesheet" type="text/css" />
+    <link href="../html/src/assets/css/dark/components/timeline.css" rel="stylesheet" type="text/css" />
+    <!-- END PAGE LEVEL PLUGINS/CUSTOM STYLES -->
+</head>
+<body data-page="true" class="page-cork-landing">
+
+    <!-- BEGIN LOADER -->
+    <div id="load_screen"> <div class="loader"> <div class="loader-content">
+        <div class="spinner-grow align-self-center"></div>
+    </div></div></div>
+    <!--  END LOADER -->
+
+    <!--  BEGIN NAVBAR  -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+
+        <div class="container-fluid">
+            
+            <div class="d-flex align-items-center">
+                <div class="navbar-toggle d-xl-none me-2 ">
+                    <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-menu-3">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 6h10" />
+                        <path d="M4 12h16" />
+                        <path d="M7 12h13" />
+                        <path d="M4 18h10" />
+                    </svg>
+                </div>
+                
+                <a class="navbar-brand" href="https://designreset.com/cork-admin/" target="_blank">
+                    <img src="./assets/images/logo2.svg" alt="logo">
+                </a>
+            </div>
+            
+            <div class="d-flex align-items-center" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-lg-0  ms-auto">
+                    <!-- <li class="nav-item d-lg-inline-block d-none">
+                        <a class="nav-link active" target="_blank" href="https://designreset.com/cork/documentation/">Documentation</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link active" target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188/support">Support</a>
+                    </li>
+                </ul>
+                <div class="">
+                    <a target="_blank" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" class="btn btn-gradient-primary">Purchase</a>
+                </div>
+            </div>
+            
+        </div>
+    </nav>
+    <!--  END NAVBAR  -->
+
+    <div class="docs-sidebar-overlay"></div>
+
+    <!-- Docs Sidebar -->
+    
+    <div class="docs-sidebar">
+
+        <div class="ds-container">
+            
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a href="https://designreset.com/cork-admin/" class="cork-html" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-bootstrap"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M2 12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2" /><path d="M2 12a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-4a2 2 0 0 1 2 -2" /><path d="M9 16v-8h3.5a2 2 0 1 1 0 4h-3.5h4a2 2 0 1 1 0 4h-4z" /></svg>
+                        Cork HTML
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://designreset.com/cork-admin-laravel/" class="cork-laravel" target="_blank">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-laravel"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 17l8 5l7 -4v-8l-4 -2.5l4 -2.5l4 2.5v4l-11 6.5l-4 -2.5v-7.5l-4 -2.5z" /><path d="M11 18v4" /><path d="M7 15.5l7 -4" /><path d="M14 7.5v4" /><path d="M14 11.5l4 2.5" /><path d="M11 13v-7.5l-4 -2.5l-4 2.5" /><path d="M7 8l4 -2.5" /><path d="M18 10l4 -2.5" /></svg>
+                        Cork Laravel
+                    </a>
+                </li>
+            </ul>
+            
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Getting Started</span></li>
+                <li><a href="./index.html">Introduction</a></li>
+                <li><a href="./license.html">Licenses</a></li>
+                <li><a href="./folder-structure.html">Folder Structure</a></li>
+                <li><a href="./grid-system.html">Grid System</a></li>
+                <li><a href="./starter-kit.html">Starter Kit</a></li>
+                <li><a href="./installation.html">Installation</a></li>
+            </ul>
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Styles and Utility</span></li>
+                <li><a href="./utility-classes.html" class="active">Cork Utility Classes</a></li>
+                <li><a href="./scss.html">SCSS</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled">
+                <li class="separator-title"><span>Help Center</span></li>
+                <li><a href="./attributes.html">Attributes</a></li>
+                <li><a href="./support.html">Support</a></li>
+                <li><a href="./changelog.html">Changelog</a></li>
+            </ul>
+
+
+            <ul class="list-unstyled outer-links">
+                <li>
+                    <a target="_blank" href="https://designreset.com/cork/documentation/laravel/index.html" class="cork-laravel-docs">
+                        <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-book-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z" /><path d="M19 16h-12a2 2 0 0 0 -2 2" /><path d="M9 8h6" /></svg> 
+                        Laravel Documentation
+                    </a>
+                </li>
+            </ul>
+            
+        </div>
+        
+    </div>
+     
+    <!-- ./End Docs Sidebar -->
+
+    <div class="tc-overlay"></div>
+
+    <!-- Docs Content Area -->
+    
+    <div class="docs-content">
+
+        <div class="dc-container pt-5">
+
+
+            <h1 class="fw:600">Cork Utility Classes</h1>
+
+            <hr>
+
+            <p>Cork Admin extends Bootstrap's utility-first approach by introducing a set of custom utility classes to enhance control, flexibility, and consistency throughout your project. These classes are lightweight, reusable, and help you apply styles directly in your markup—speeding up development without compromising maintainability.</p>
+
+
+
+            <h4 class="mt-5 mb-3 fw:600">🎯 Font Weight Utilities (fw:100 - fw:900)</h4>
+            
+            <p class="mb-4">Cork offers an extended range of font-weight utility classes beyond Bootstrap's defaults. These classes allow developers to precisely control text thickness for headings, labels, and content blocks.</p>
+
+
+            <div class="table-responsive  mb-3" style="max-width: 515px;">
+                <table class="table table-bordered mb-4">
+                    <thead>
+                        <tr>
+                            <th class="text-dark:500 dark:text-dark:300">Class</th>
+                            <th class="text-dark:500 dark:text-dark:300">Font Weight</th>
+                            <th class="text-dark:500 dark:text-dark:300">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:100</span></td>
+                            <td><span class="fw:100">100</span></td>
+                            <td>Thin</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:200</span></td>
+                            <td><span class="fw:200">200</span></td>
+                            <td>Extra Light</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:300</span></td>
+                            <td><span class="fw:300">300</span></td>
+                            <td>Light</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:400</span></td>
+                            <td><span class="fw:400">400</span></td>
+                            <td>Normal / Regular</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:500</span></td>
+                            <td><span class="fw:500">500</span></td>
+                            <td>Medium</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:600</span></td>
+                            <td><span class="fw:600">600</span></td>
+                            <td>Semi Bold</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:700</span></td>
+                            <td><span class="fw:700">700</span></td>
+                            <td>Bold</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:800</span></td>
+                            <td><span class="fw:800">800</span></td>
+                            <td>Extra Bold</td>
+                        </tr>
+                        <tr>
+                            <td><span class="text-primary:500 bg-primary:100 dark:text-primary:50 dark:bg-primary:500 badge fw:500 dark:fw:400">fw:900</span></td>
+                            <td><span class="fw:900">900</span></td>
+                            <td>Black / Ultra Bold</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="code-snippet">
+                <p class="px-3">HTML</p>
+
+<pre class="mb-0"><code class="language-html" id="copy-fw">&lt;h1 class="fw&hyphen;700"&gt;Bold Heading&lt;/h1&gt;
+ &lt;p class="fw&hyphen;300"&gt;This is light&hyphen;weight paragraph text.&lt;/p&gt;
+ &lt;span class="fw&hyphen;900"&gt;High&hyphen;emphasis label&lt;/span&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-fw"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+            
+
+
+        <h4 class="mt-5 mb-3 fw:600">🎨 Color Utilities</h4>
+                    
+        <p class="mb-4">Cork introduces an extended color scale for colors, offering 11 gradient levels ranging from the lightest tint to the deepest shade. This allows for subtle UI differentiation, status indicators, and theme-based color usage</p>
+
+
+        <style>
+            .t-docs-preview {
+                display: block;
+                width: 25px;
+                height: 25px;
+                background: #000;
+                border-radius: 30px;
+                margin: 0 auto;
+            }
+        </style>
+        
+        
+        <div class="row">
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-primary:100 text-primary:500 dark:bg-primary:500 dark:text-primary:100 mb-3">Primary</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-primary:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-info:100 text-info:500 dark:bg-info:500 dark:text-info:100 mb-3">Info</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-info:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-success:100 text-success:500 dark:bg-success:500 dark:text-success:100 mb-3">Success</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-success:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-warning:100 text-warning:500 dark:bg-warning:500 dark:text-warning:100 mb-3">Warning</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-warning:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-danger:100 text-danger:500 dark:bg-danger:500 dark:text-danger:100 mb-3">Danger</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-danger:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-secondary:100 text-secondary:500 dark:bg-secondary:500 dark:text-secondary:100 mb-3">Secondary</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-secondary:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="text-center">
+                    <span class="badge bg-dark:100 text-dark:500 dark:bg-dark:500 dark:text-dark:100 mb-3">Dark</span>
+                </div>
+                
+                <div class="table-responsive  mb-3">
+                    <table class="table table-bordered mb-4">
+                        <thead>
+                            <tr>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Shade Level</th>
+                                <th class="text-dark:500 dark:text-dark:300 text-center">Class</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:50"></span></td>
+                                <td class="text-center"><span class="fw:400">50</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:100"></span></td>
+                                <td class="text-center"><span class="fw:400">100</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:200"></span></td>
+                                <td class="text-center"><span class="fw:400">200</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:300"></span></td>
+                                <td class="text-center"><span class="fw:400">300</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:400"></span></td>
+                                <td class="text-center"><span class="fw:400">400</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:500"></span></td>
+                                <td class="text-center"><span class="fw:400">500</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:600"></span></td>
+                                <td class="text-center"><span class="fw:400">600</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:700"></span></td>
+                                <td class="text-center"><span class="fw:400">700</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:800"></span></td>
+                                <td class="text-center"><span class="fw:400">800</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:900"></span></td>
+                                <td class="text-center"><span class="fw:400">900</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="t-docs-preview bg-dark:1000"></span></td>
+                                <td class="text-center"><span class="fw:400">1000</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+        </div>
+        
+
+
+        <h4 class="mt-5 mb-3 fw:600">Background Color Utilities (bg-*:50 - bg-*:1000)</h4>
+            
+        <p class="mb-4">Cork Admin provides a flexible and scalable approach to applying background colors using a custom color palette system. These utility classes allow developers to easily control the look and feel of components across the application—ranging from subtle light tones to bold, high-contrast shades.</p>
+
+        <p class="mb-4">Whether you're styling sections, cards, buttons, or alerts, Cork's background utility classes make it simple to apply consistent design tokens that match your brand identity.</p>
+        
+        
+        <h5 class="mt-5 mb-3 fw:600">🧩 How It Works</h5>
+
+        <p class="mb-4">These colors are accessible through utility classes in the format:</p>
+        
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+        <pre class="mb-0">
+<code class="language-bash" id="copy-background-color">bg&hyphen;&lcub;color&rcub;&colon;&lcub;weight&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-background-color"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{color}</code> is the color name (e.g., <code>primary</code>, <code>secondary</code>, etc.)</li>
+            <li><code>{weight}</code> is the shade value (e.g., <code>100</code>, <code>500</code>, <code>1000</code>, etc.)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-bg-where">&lt;div class="bg&hyphen;primary&colon;100"&gt;Light Background&lt;/div&gt;
+ &lt;div class="bg&hyphen;primary&colon;900 text&hyphen;white"&gt;Dark Background&lt;/div&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-bg-where"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+
+        <h4 class="mt-5 mb-3 fw:600">Text Color Utilities (text-*:50 - text-*:1000)</h4>
+                    
+        <p class="mb-4">Cork Admin offers a robust set of text color utility classes that allow developers to effortlessly apply consistent and scalable typography colors throughout the application. These utilities are directly mapped to your project's custom color palette, ensuring design consistency and flexibility.</p>
+
+        <p class="mb-4">Whether you're designing a dashboard, form labels, alerts, or buttons—Cork’s text color classes help maintain visual clarity and branding.</p>
+
+
+        <h5 class="mt-5 mb-3 fw:600">🧩 How It Works</h5>
+
+        <p class="mb-4">Each text color is defined based on your palette and can be applied using the format:</p>
+
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+        <pre class="mb-0">
+<code class="language-bash" id="copy-text-color">text&hyphen;&lcub;color&rcub;&colon;&lcub;weight&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-text-color"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{color}</code> is the color name (e.g., <code>primary</code>, <code>secondary</code>, etc.)</li>
+            <li><code>{weight}</code> is the shade value (e.g., <code>100</code>, <code>500</code>, <code>1000</code>, etc.)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-txt-how">&lt;p class="text&hyphen;primary&colon;100"&gt;This text uses a light primary color.&lt;/p&gt;
+ &lt;p class="text&hyphen;secondary&colon;600"&gt;This text uses a medium secondary color.&lt;/p&gt;
+ &lt;p class="text&hyphen;success&colon;900"&gt;This text uses a dark success color for contrast.&lt;/p&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-txt-how"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <h4 class="mt-5 mb-3 fw:600">Border Utilities</h4>
+                            
+        <p class="mb-4">Cork Admin includes an extensive suite of border utility classes that allow you to define border styles, widths, radii, and colors with precision. These utilities follow a consistent naming convention and work seamlessly with your custom color palette.</p>
+
+        <p class="mb-4">Use these classes to style components such as cards, containers, buttons, tables, or alerts, giving you full control over the visual structure and layout aesthetics.</p>
+
+
+        <h5 class="mt-5 mb-3 fw:600">🎨 Border Color</h5>
+
+        <p class="mb-4">Customize border color using your custom palette:</p>
+
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+<pre class="mb-0">
+<code class="language-bash" id="copy-border-color">border&hyphen;&lcub;color&rcub;&colon;&lcub;weight&rcub;
+
+  border&hyphen;&lcub;direction&rcub;&hyphen;&lcub;color&rcub;&colon;&lcub;weight&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-color"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{color}</code> is the color name (e.g., <code>primary</code>, <code>secondary</code>, etc.)</li>
+            <li><code>{weight}</code> is the shade value (e.g., <code>100</code>, <code>500</code>, <code>1000</code>, etc.)</li>
+            <li><code>{direction}</code> is the direction value (e.g., <code>top</code>, <code>left</code>, <code>bottom</code>, <code>right</code> etc.)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-bc-where">&lt;div class="border&hyphen;primary&colon;300"&gt;All border border primary&lt;/div&gt;
+ &lt;div class="border&hyphen;bottom&hyphen;danger&colon;600"&gt;Border bottom danger&lt;/div&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-bc-where"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <h5 class="mt-5 mb-3 fw:600">Supported Sides:</h5>
+
+        <div class="table-responsive  mb-3" style="max-width: 515px;">
+            <table class="table table-bordered mb-4">
+                <thead>
+                    <tr>
+                        <th class="text-dark:500 dark:text-dark:300">Class</th>
+                        <th class="text-dark:500 dark:text-dark:300">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-{color}:{weight}</span></td>
+                        <td>All Sides</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-top-{color}:{weight}</span></td>
+                        <td>Top</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-bottom-{color}:{weight}</span></td>
+                        <td>Bottom</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-left-{color}:{weight}</span></td>
+                        <td>Left</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-right-{color}:{weight}</span></td>
+                        <td>Right</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+
+        <h5 class="mt-5 mb-3 fw:600">📐 Border Width</h5>
+
+        <p class="mb-4">Control the thickness of borders using :</p>
+
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+<pre class="mb-0">
+<code class="language-bash" id="copy-border-width">border&hyphen;width&colon;&lcub;number&rcub;
+
+  border&hyphen;&lcub;direction&rcub;&hyphen;width&colon;&lcub;number&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-width"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{number}</code> is the width value (acceptable value, <code>1</code> to <code>10</code>)</li>
+            <li><code>{direction}</code> is the direction value (e.g., <code>top</code>, <code>left</code>, <code>bottom</code>, <code>right</code> etc.)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-bw-where">&lt;div class="border&hyphen;width&colon;3"&gt;All border border primary&lt;/div&gt;
+ &lt;div class="border&hyphen;bottom&hyphen;width&colon;6"&gt;Border bottom width&lt;/div&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-bw-where"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <h5 class="mt-5 mb-3 fw:600">Supported Sides:</h5>
+
+        <div class="table-responsive  mb-3" style="max-width: 515px;">
+            <table class="table table-bordered mb-4">
+                <thead>
+                    <tr>
+                        <th class="text-dark:500 dark:text-dark:300">Class</th>
+                        <th class="text-dark:500 dark:text-dark:300">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-width:{number}</span></td>
+                        <td>All Sides</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-top-width:{number}</span></td>
+                        <td>Top</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-bottom-width:{number}</span></td>
+                        <td>Bottom</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-left-width:{number}</span></td>
+                        <td>Left</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-right-width:{number}</span></td>
+                        <td>Right</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+
+        <h5 class="mt-5 mb-3 fw:600">✏️ Border Style Classes</h5>
+
+        <p class="mb-4">Apply different border styles with the following classes:</p>
+
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+<pre class="mb-0">
+<code class="language-bash" id="copy-border-style">border&hyphen;style&colon;&lcub;name&rcub;
+
+  border&hyphen;&lcub;direction&rcub;&hyphen;style&colon;&lcub;name&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-style"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{name}</code> is the name value (e.g., <code>hidden</code>, <code>solid</code>, <code>dashed</code>, <code>dotted</code>, <code>groove</code>, <code>outset</code>)</li>
+            <li><code>{direction}</code> is the direction value (e.g., <code>top</code>, <code>left</code>, <code>bottom</code>, <code>right</code>)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-border-style-where">&lt;div class="border&hyphen;style&colon;solid"&gt;All sides of the border is styled solid&lt;/div&gt;
+ &lt;div class="border&hyphen;bottom&hyphen;style&colon;dotted"&gt;Bottom side of the border is styled Dotted&lt;/div&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-style-where"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <h5 class="mt-5 mb-3 fw:600">Supported Sides:</h5>
+
+        <div class="table-responsive  mb-3" style="max-width: 515px;">
+            <table class="table table-bordered mb-4">
+                <thead>
+                    <tr>
+                        <th class="text-dark:500 dark:text-dark:300">Class</th>
+                        <th class="text-dark:500 dark:text-dark:300">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-style:{name}</span></td>
+                        <td>All Sides</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-top-style:{name}</span></td>
+                        <td>Top</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-bottom-style:{name}</span></td>
+                        <td>Bottom</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-left-style:{name}</span></td>
+                        <td>Left</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-right-style:{name}</span></td>
+                        <td>Right</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+
+        <h5 class="mt-5 mb-3 fw:600">🟦 Border Radius Classes</h5>
+
+        <p class="mb-4">Define how rounded your element corners appear:</p>
+
+        <div class="code-snippet">
+            <p class="px-3">Syntax</p>
+
+<pre class="mb-0">
+<code class="language-bash" id="copy-border-radius">border&hyphen;radius&colon;&lcub;number&rcub;
+
+  border&hyphen;&lcub;yaxis&hyphen;direction&rcub;&hyphen;&lcub;xaxis&hyphen;direction&rcub;&hyphen;radius&colon;&lcub;number&rcub;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-radius"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <p class="mt-4 mb-3 fw:600 dark:fw:500 text-dark:500 dark:text-dark:100">Where :</p>
+
+        <ul class="mb-3">
+            <li><code>{number}</code> is the number value (acceptable value, <code>1</code> to <code>50</code>)</li>
+            <li><code>{yaxis-direction}</code> is the direction value (e.g., <code>top</code>, <code>bottom</code>)</li>
+            <li><code>{xaxis-direction}</code> is the direction value (e.g., <code>left</code>, <code>right</code>)</li>
+        </ul>
+
+        <div class="code-snippet">
+            <p class="px-3">HTML</p>
+
+        <pre class="mb-0">
+<code class="language-html" id="copy-border-radius-where">&lt;div class="border&hyphen;radius&colon;20"&gt;All sides of the border is 20px rouded&lt;/div&gt;
+ &lt;div class="border&hyphen;bottom&hyphen;right&hyphen;radius&colon;30"&gt;Bottom right side of the border is 30px rounded&lt;/div&gt;</code></pre>
+<div class="copy-icon jsclipboard"  data-clipboard-target="#copy-border-radius-where"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></div>
+</div>
+
+
+        <h5 class="mt-5 mb-3 fw:600">Supported Sides:</h5>
+
+        <div class="table-responsive  mb-3" style="max-width: 515px;">
+            <table class="table table-bordered mb-4">
+                <thead>
+                    <tr>
+                        <th class="text-dark:500 dark:text-dark:300">Class</th>
+                        <th class="text-dark:500 dark:text-dark:300">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-radius:{number}</span></td>
+                        <td>All Sides</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-top-right-radius:{number}</span></td>
+                        <td>Top Right</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-top-left-radius:{number}</span></td>
+                        <td>Top Left</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-bottom-right-radius:{number}</span></td>
+                        <td>Bottom Right</td>
+                    </tr>
+                    <tr>
+                        <td><span class="text-primary:600 dark:text-primary:300">border-bottom-left-radius:{number}</span></td>
+                        <td>Bottom Left</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        </div>
+
+
+        <!-- Copyright Footer Wrapper -->
+
+        <div id="copyrightFooterWrapper">
+
+            <div class="copyright-footer-wrapper container-fluid">
+
+                <div class="d-flex justify-content-between">
+                    <div class="">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Copyright © <span class="dynamic-year">2026</span> <a target="_blank" class="text-success:500 dark:text-success:400" href="https://designreset.com/cork-admin/">DesignReset</a>, All rights reserved.</p>
+                    </div>
+
+                    <div class="d-lg-block d-none">
+                        <p class="mb-0 text-dark:500 dark:text-dark:200">Coded with <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="text-danger:500 dark:text-danger:400 icon icon-tabler icons-tabler-outline icon-tabler-heart-bolt"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.003 5.997" /><path d="M19 16l-2 3h4l-2 3" /></svg></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ./End Copyright Footer Wrapper -->
+
+
+    </div>
+     
+    <!-- ./End Docs Content Area -->
+
+
+    <!-- BEGIN GLOBAL MANDATORY SCRIPTS -->
+    <script src="../html/src/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../html/src/plugins/src/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../html/src/plugins/src/mousetrap/mousetrap.min.js"></script>
+    <script src="../html/src/plugins/src/waves/waves.min.js"></script>
+    <script src="../html/src/plugins/src/prism/prism.js"></script>
+    <script src="../html/src/plugins/src/clipboard/clipboard.min.js"></script>
+    <script src="../html/src/assets/js/theme-customizer.js"></script>
+    <!-- END GLOBAL MANDATORY SCRIPTS -->
+
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+    <script src="./assets/script.js"></script>
+    <!-- BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS -->
+</body>
+</html>

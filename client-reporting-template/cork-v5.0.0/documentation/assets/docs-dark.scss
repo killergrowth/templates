@@ -1,0 +1,426 @@
+body {
+    &.dark {
+
+        .navbar {
+            border-bottom: 1px dashed var(--dark_500);
+        }
+        
+        
+        .docs-sidebar {
+            // width: 255px;
+            width: 300px;
+            position: fixed;
+            z-index: 1026;
+            transition: width 0.1s, left 0.1s;
+            height: 100vh;
+            touch-action: none;
+            user-select: none;
+            -webkit-user-drag: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+            // top: 108px;
+            top: 73px;
+            left: 0;
+            padding: 25px 16px;
+            border-right: 1px dashed var(--dark_500);
+            background: var(--dark_900);
+        
+            .ds-container {
+        
+                position: relative;
+                height: calc(100vh - 95px);
+                
+                ul {
+        
+                    li {
+            
+                        &.separator-title {
+                            font-size: 13px;
+                            font-weight: 500;
+        
+                            span {
+                                padding: 11px 14px;
+                                display: flex;
+                                font-size: 14px;
+                                letter-spacing: 1px;
+                                text-transform: uppercase;
+                                color: var(--dark_500);
+                                font-weight: 700;
+                            }
+                        }
+                        
+                        a {
+                            padding: 9px 25px 9px 15px;
+                            display: flex;
+                            font-size: 14px;
+                            // letter-spacing: 0;
+                            font-weight: 600;
+                            // margin-left: 16px;
+                            // border-left: 1px solid var(--dark_100);
+                            color: var(--dark_200);
+                            display: flex;
+                            align-items: center;
+        
+                            svg {
+                                // margin-right: 10px;
+                                // stroke-width: 1.5px;
+                                // width: 30px;
+                                // height: 30px;
+        
+                                margin-right: 10px;
+                                stroke-width: 1.3px;
+                                width: 30px;
+                                height: 30px;
+                            }
+                            
+                            &.cork-html {
+        
+                                font-size: 15px;
+        
+                                svg {
+                                    margin-right: 10px;
+                                    stroke-width: 1.3px;
+                                    width: 35px;
+                                    height: 35px;
+                                }
+                                
+                                &:hover {
+                                    color: var(--secondary_300);
+                                }
+                            }
+        
+                            &.cork-laravel {
+        
+                                font-size: 15px;
+                                
+                                svg {
+                                    margin-right: 10px;
+                                    stroke-width: 1.3px;
+                                    width: 35px;
+                                    height: 35px;
+                                }
+                                &:hover {
+                                    color: var(--danger_300);
+                                }
+                            }
+        
+                            &.cork-html-docs {
+                                &:hover {
+                                    color: var(--secondary_300);
+                                }
+                            }
+        
+                            &.cork-laravel-docs {
+                                &:hover {
+                                    color: var(--danger_300);
+                                }
+                            }
+                            
+                            
+                            // &.active {
+                            //     color: var(--primary_500);
+                            // }
+        
+                            // svg {
+                            //     margin-right: 5px
+                            // }
+                        }
+                    }
+                    
+                    &:not(.outer-links) {
+        
+                        li {
+            
+                            &.separator-title {
+                                font-size: 13px;
+                                font-weight: 500;
+            
+                                span {
+                                    padding: 11px 14px;
+                                    display: flex;
+                                    font-size: 14px;
+                                    letter-spacing: 1px;
+                                    text-transform: uppercase;
+                                    color: var(--dark_100);
+                                    font-weight: 600;
+                                }
+                            }
+                            
+                            a {
+                                padding: 9px 25px 9px 15px;
+                                display: flex;
+                                font-size: 15px;
+                                letter-spacing: 0;
+                                font-weight: 500;
+                                margin-left: 16px;
+                                border-left: 1px solid var(--dark_500);
+                                color: var(--dark_300);
+            
+                                &:hover {
+                                    color: var(--primary_100);
+                                }
+                                
+                                &.active {
+                                    color: var(--primary_200);
+                                }
+        
+                                &.cork-laravel-docs {
+                                    color: var(--danger_600);
+                                    font-weight: 600;
+                                }
+                            }
+                        }
+                    }
+                    
+                    
+                }
+            }
+        
+            
+        }
+        
+        
+        .docs-content {
+            // margin-left: 212px; 
+            // margin-left: 255px;
+            margin-left: 300px;
+            padding: 0 25px;
+            margin-top: 72px;
+        
+            .dc-container {
+        
+                max-width: 1100px;
+                margin: 0 auto;
+                
+                h1 {
+                    // font-size: 35px;
+                    font-size: 35px;
+                }
+        
+                h4 {
+                    // font-size: 22px;
+                    font-size: 25px;
+                }
+                
+                hr {
+                    border-top: 1px dashed var(--dark_300);
+                }
+                p {
+                    font-size: 16px;
+                    letter-spacing: 0;
+                    color: var(--dark_300);
+                }
+        
+                ul {
+                    li {
+                        font-size: 16px;
+                        letter-spacing: 0;
+                        color: var(--dark_300);
+                        margin-bottom: 10px;
+                    }
+                }
+        
+        
+                .code-snippet {
+                    position: relative;
+                    border-radius: 15px;
+                    // background: var(--dark_800);
+                    // background: var(--dark_100);
+                    background: var(--dark_600);
+                    padding: 10px;
+                    p {
+                        font-size: 14px;
+                        font-weight: 400;
+                        color: var(--dark_100);
+                        letter-spacing: 1.5px;
+                    }
+                    pre {
+                        border-radius: 10px;
+                        // background: var(--dark_500) !important;
+                        // background: var(--dark_50) !important;
+                        background: var(--dark_900) !important;
+        
+                        code {
+                            font-size: 13px;
+                            background: transparent;
+        
+                            .token.punctuation {
+                                color: var(--dark_200);
+                            }
+                            .token.block-comment,
+                            .token.cdata,
+                            .token.comment,
+                            .token.doctype,
+                            .token.prolog {
+                                color: var(--dark_300);
+                            }
+                            
+                            .token.attr-name, .token.deleted, .token.namespace, .token.tag {
+                                color: var(--danger_500);                        
+                            }
+                            
+                            .token.attr-value, .token.char, .token.regex, .token.string, .token.variable {
+                                // color: var(--dark_300);
+                                color: var(--success_400);
+                            }
+                        }
+                        
+                        &.language-markup {
+                            code {
+                                color: var(--secondary_400) !important;
+                            }
+                        }
+        
+                        &.language-yaml {
+                            code {
+                                color: var(--danger_400) !important;
+                            }
+                        }
+        
+                        &.language-bash {
+                            code {
+                                color: var(--secondary_400) !important;
+                            }
+                        }
+                    }
+        
+                    .copy-icon {
+                        position: absolute;
+                        top: 7px;
+                        right: 13px;
+        
+                        svg {
+                            color: var(--dark_100);
+                            width: 18px;
+                            height: 18px;
+                            cursor: pointer;
+                        }
+                    }
+                }
+        
+                .grid-system-page {
+                    .row {
+                        [class^="col"] {
+                            padding: 15px;
+                            background: var(--dark_800);
+                            color: var(--dark_200);
+                            font-weight: 500;
+                            border: 1px solid var(--dark_500);
+                        }
+                    }
+                }
+        
+                .alert {
+                    p {
+                        font-size: 14px;
+                    }
+        
+                    code {
+                        background-color: var(--dark_500);
+                        color: var(--white) !important;
+                    }
+                }
+                
+            }
+        }
+        
+        
+        #copyrightFooterWrapper {
+            position: relative;
+            padding: 20px 25px;
+            border-top: 1px dashed var(--dark_500);
+            margin: 0 -25px;
+            margin-top: 45px;
+        
+            svg {
+                width: 22px;
+                height: 22px;
+                color: var(--danger_500);
+            }
+        }
+        
+        .docs-sidebar-overlay {
+            display: none;
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.12);
+            background: linear-gradient(75deg, rgba(22, 28, 36, 0.48) 0%, rgb(22, 28, 36) 100%);
+            z-index: 1000 !important;
+            opacity: 0;
+            transition: all 0.5s ease-in-out;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            touch-action: pan-y;
+            user-select: none;
+            -webkit-user-drag: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        }
+
+
+        .timeline {
+            .timeline-meta {
+                h4 {
+                    font-size: 14px;
+                    font-weight: 600;
+                }
+            }
+        }
+
+    }
+
+}
+
+
+
+body {
+    &.dark.docs-sidebar-open {
+
+        .docs-sidebar-overlay {
+            display: block;
+            opacity: 1;
+        }
+    }
+}
+
+
+
+@media (max-width: 1199px) {
+
+    body {
+        &.dark.docs-sidebar-open {
+            .docs-sidebar {
+                left: 0;
+            }
+        }
+    }
+
+
+    body {
+        &.dark {
+    
+            .navbar {
+                padding: 0 0;
+            }
+            
+            .docs-sidebar {
+                left: -300px;
+                // width: 260px;
+                width: 295px;
+            }
+
+            
+            
+            .docs-content {
+                margin-left: 0;
+                .dc-container {
+                    max-width: none;
+                }
+            }
+
+        }
+    }
+    
+}
+
